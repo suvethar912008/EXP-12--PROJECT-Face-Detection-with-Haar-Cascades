@@ -70,6 +70,7 @@ plt.show()
 <img width="346" height="397" alt="image" src="https://github.com/user-attachments/assets/9dcbbce9-53f0-4f62-974a-b5ab7fd55157" />
 <img width="367" height="397" alt="Screenshot 2026-12-04 215829" src="https://github.com/user-attachments/assets/8c8a1c31-5aa4-48e1-9b45-4d824de6be12" />
 # Face Detection
+
 ```
 import cv2
 import matplotlib.pyplot as plt
@@ -99,10 +100,12 @@ plt.imshow(img)
 plt.title("Face Detection")
 plt.axis('off')
 plt.show()
+
 ```
 <img width="432" height="512" alt="image" src="https://github.com/user-attachments/assets/200101cb-3c0b-42b6-b7ee-768cd05e9ec8" />
 
 # Eye Detection
+
 ```
 
 import cv2
@@ -163,6 +166,7 @@ plt.imshow(img)
 plt.title("Eye Detection")
 plt.axis('off')
 plt.show()
+
 ```
 <img width="652" height="717" alt="image" src="https://github.com/user-attachments/assets/827db8e4-747d-460a-8ea8-78fde062b4c0" />
 # RESULT
